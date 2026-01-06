@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ÜST MENÜ */
+header {
+    background: #0a0a23;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+/* ANA BAŞLIK */
+.hero {
+    background: #f4f4f4;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* ÜRÜNLER */
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    width: 220px;
+    padding: 15px;
+    text-align: center;
+}
+
+.product-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+button {
+    background: #0a0a23;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* ALT KISIM */
+footer {
+    background: #0a0a23;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+/* KART HOVER EFEKTİ */
+.product-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* BUTON HOVER */
+button {
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #1a1a4f;
+    transform: scale(1.05);
+}
+
+/* MENÜ HOVER */
+header nav a:hover {
+    text-decoration: underline;
+}
